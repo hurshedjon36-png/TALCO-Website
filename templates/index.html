@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ЧСК — Ширкати Алюминийи Тоҷик</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f6f9;
+            color: #303747;
+        }
+
+        header {
+            background: white;
+            padding: 15px 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+            border-bottom: 3px solid #bd2454;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .brand img {
+            width: 75px;
+            height: 75px;
+            object-fit: contain;
+        }
+
+        .brand h2 {
+            margin: 0;
+            color: #9d2048;
+            font-size: 21px;
+        }
+
+        .brand p {
+            margin: 6px 0 0;
+            color: #737b88;
+            font-size: 13px;
+        }
+
+        nav {
+            display: flex;
+            gap: 22px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #344054;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #bd2454;
+        }
+
+        .hero {
+            min-height: 460px;
+            padding: 80px 7%;
+            display: flex;
+            align-items: center;
+            color: white;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(35, 12, 30, 0.88),
+                    rgba(35, 12, 30, 0.25)
+                ),
+                url("/static/factory.jpg");
+
+            background-size: cover;
+            background-position: center;
+            border-bottom: 6px solid #bd2454;
+        }
+
+        .hero-content {
+            max-width: 700px;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            line-height: 1.4;
+            margin: 0 0 20px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #f1e8ed;
+            margin-bottom: 28px;
+        }
+
+        .hero a {
+            display: inline-block;
+            background: #bd2454;
+            color: white;
+            padding: 14px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero a:hover {
+            background: #941b40;
+        }
+
+        .container {
+            padding: 45px 6%;
+        }
+
+        .section-title {
+            color: #9d2048;
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+
+        .section-description {
+            color: #788293;
+            margin-bottom: 28px;
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            display: block;
+            background: white;
+            padding: 28px 22px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            text-align: center;
+            border: 1px solid #e8e9ee;
+            text-decoration: none;
+            color: inherit;
+            transition: 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #bd2454;
+            box-shadow: 0 8px 22px rgba(189,36,84,0.12);
+        }
+
+        .symbol {
+            font-size: 34px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #9d2048;
+            margin: 0 0 12px;
+        }
+
+        .card p {
+            color: #788293;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        footer {
+            background: #202b3d;
+            color: #d6dce5;
+            text-align: center;
+            padding: 25px;
+            font-size: 13px;
+            border-top: 4px solid #bd2454;
+        }
+
+        @media (max-width: 650px) {
+            .brand h2 {
+                font-size: 17px;
+            }
+
+            .hero h1 {
+                font-size: 27px;
+            }
+
+            .hero {
+                padding: 60px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="brand">
+        <img src="/static/talco.jpg" alt="Рамзи TALCO">
+
+        <div>
+            <h2>ЧСК «Ширкати Алюминийи Тоҷик»</h2>
+            <p>Сомонаи расмии корхона</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="/">Асосӣ</a>
+        <a href="#company">Дар бораи корхона</a>
+        <a href="#reports">Ҳисоботҳо</a>
+        <a href="#contacts">Тамос</a>
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>ЧСК «Ширкати Алюминийи Тоҷик»</h1>
+
+        <p>
+            Системаи ягонаи иттилоотӣ ва ҳисоботии корхона.
+            Маълумотҳои истеҳсолӣ, нишондиҳандаҳо ва ҳисоботҳо
+            дар як муҳити муосири электронӣ.
+        </p>
+
+        <a href="#reports">Ба ҳисоботҳо гузаштан</a>
+
+    </div>
+
+</section>
+
+<div class="container" id="company">
+
+    <h2 class="section-title">Системаи иттилоотии корхона</h2>
+
+    <p class="section-description">
+        Интихоби бахши зарурӣ барои кор бо маълумотҳо ва ҳисоботҳо.
+    </p>
+
+    <div class="menu">
+
+        <a href="/data" class="card">
+            <div class="symbol">📊</div>
+            <h3>Маълумоти SPEKAN</h3>
+            <p>Маълумоти асосӣ ва нишондиҳандаҳои истеҳсолӣ.</p>
+        </a>
+
+        <a href="/import" class="card">
+            <div class="symbol">📥</div>
+            <h3>Воридоти маълумот</h3>
+            <p>Ворид кардани маълумоти нав аз файли TXT.</p>
+        </a>
+
+        <a href="#reports" class="card">
+            <div class="symbol">📈</div>
+            <h3>Ҳисоботҳо</h3>
+            <p>Ҳисоботҳои истеҳсолӣ ва таҳлили маълумотҳо.</p>
+        </a>
+
+        <a href="#company" class="card">
+            <div class="symbol">🏭</div>
+            <h3>Дар бораи корхона</h3>
+            <p>Маълумоти умумӣ ва фаъолияти корхона.</p>
+        </a>
+
+    </div>
+
+</div>
+
+<div class="container" id="reports">
+    <h2 class="section-title">Ҳисоботҳои истеҳсолӣ</h2>
+    <p class="section-description">
+        Ҳисоботҳо дар асоси маълумоти SPEKAN коркард мешаванд.
+    </p>
+</div>
+
+<footer id="contacts">
+    © 2026 ЧСК «Ширкати Алюминийи Тоҷик»
+    <br><br>
+    Сомонаи расмии корхона
+</footer>
+
+</body>
+</html>
