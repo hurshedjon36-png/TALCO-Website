@@ -6,7 +6,7 @@ import os
 import secrets
 from datetime import datetime
 
-app = Flask(__name__)
+app = Flask(__name__, static_folder="templates/static", static_url_path="/static")
 app.secret_key = "spekan-local-secret-key"
 
 create_tables()
