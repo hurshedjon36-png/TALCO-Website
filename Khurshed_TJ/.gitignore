@@ -1,0 +1,7 @@
+﻿__pycache__/
+*.pyc
+*.db
+.env
+.venv/
+*_backup.py
+*_backup*.html

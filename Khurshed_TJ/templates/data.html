@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Маълумотҳои SPEKAN</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f4f8;
+            color: #263445;
+        }
+
+        .header {
+            background: #172b4d;
+            color: white;
+            padding: 20px 30px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 25px;
+        }
+
+        .top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .top h2 {
+            margin: 0;
+        }
+
+        .btn {
+            background: #1769aa;
+            color: white;
+            padding: 11px 18px;
+            border: none;
+            border-radius: 6px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .table-box {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            overflow-x: auto;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 750px;
+        }
+
+        th {
+            background: #e8eef5;
+            color: #172b4d;
+            padding: 13px 10px;
+            text-align: center;
+        }
+
+        td {
+            padding: 11px 10px;
+            text-align: center;
+            border-bottom: 1px solid #e5eaf0;
+        }
+
+        tr:hover {
+            background: #f5f8fc;
+        }
+
+        .empty {
+            padding: 30px;
+            color: #8995a5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        SPEKAN — Маълумотҳо
+    </div>
+
+    <div class="container">
+
+        <div class="top">
+            <h2>Ҷадвали маълумотҳо</h2>
+            <a href="/" class="btn">Ба саҳифаи асосӣ</a>
+        </div>
+
+        <div class="table-box">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>№</th>
+                        <th>NK</th>
+                        <th>NV</th>
+                        <th>SI</th>
+                        <th>FE</th>
+                        <th>MK</th>
+                        <th>SR</th>
+                        <th>DATA</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    {% for row in records %}
+                    <tr>
+                        <td>{{ row[0] }}</td>
+                        <td>{{ row[1] }}</td>
+                        <td>{{ row[2] }}</td>
+                        <td>{{ row[3] }}</td>
+                        <td>{{ row[4] }}</td>
+                        <td>{{ row[5] }}</td>
+                        <td>{{ row[6] }}</td>
+                        <td>{{ row[7] }}</td>
+                    </tr>
+                    {% else %}
+                    <tr>
+                        <td colspan="8" class="empty">
+                            Ҳоло ягон маълумот сабт нашудааст
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

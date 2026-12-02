@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Воридоти маълумот — SPEKAN</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f4f8;
+            color: #263445;
+        }
+
+        .header {
+            background: #172b4d;
+            color: white;
+            padding: 20px 30px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: 40px auto;
+            padding: 25px;
+        }
+
+        .form-box {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #172b4d;
+        }
+
+        label {
+            display: block;
+            margin: 22px 0 8px;
+            font-weight: bold;
+        }
+
+        input[type="date"],
+        input[type="file"] {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccd5df;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+
+        button {
+            margin-top: 25px;
+            width: 100%;
+            padding: 14px;
+            background: #1769aa;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #12558b;
+        }
+
+        .back {
+            display: inline-block;
+            margin-top: 20px;
+            color: #1769aa;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        SPEKAN — Воридоти маълумот
+    </div>
+
+    <div class="container">
+        <div class="form-box">
+
+           
+<h2>Ворид кардани маълумот аз TXT</h2>
+
+{% if message %}
+    <p style="padding:12px; background:#e8f5e9; color:#256029; border-radius:6px;">
+        {{ message }}
+        {% if total %}
+            <br>Миқдори сабтҳо: {{ total }}
+        {% endif %}
+    </p>
+{% endif %}
+
+{% if duplicate %}
+
+    <div style="background:#fff3cd; padding:20px; border-radius:8px;">
+        <h3>Диққат!</h3>
+
+        <p>
+            Барои санаи {{ date_value }} аллакай
+            {{ existing }} сабт мавҷуд аст.
+        </p>
+
+        <p>Маълумоти пешинаро нест карда, маълумоти навро ворид кунем?</p>
+
+        <form method="POST" action="/confirm_import">
+            <button type="submit" name="action" value="yes">
+                Бале, нест кардан ва ворид намудан
+            </button>
+
+            <button type="submit" name="action" value="no"
+                    style="background:#777;">
+                Не, бекор кардан
+            </button>
+        </form>
+    </div>
+
+{% else %}
+
+    <form method="POST" enctype="multipart/form-data">
+
+        <label>Санаи маълумот:</label>
+        <input type="date" name="data" required>
+
+        <label>Интихоби файли TXT:</label>
+        <input type="file" name="file" accept=".txt" required>
+
+        <button type="submit">
+            Ворид кардани маълумот
+        </button>
+
+    </form>
+
+{% endif %}
+
+<a href="/" class="back">← Ба саҳифаи асосӣ</a>
+
+
+            </form>
+
+            <a href="/" class="back">← Ба саҳифаи асосӣ</a>
+
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,553 @@
+
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ЧСК — Ширкати Алюминийи Тоҷик</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #172d4d;
+            background: #f1f5fb;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .top-line {
+            height: 5px;
+            background: #bd2454;
+        }
+
+        header {
+            background: #ffffff;
+            border-bottom: 1px solid #e3e9f1;
+            padding: 12px 4%;
+        }
+
+        .header-inner {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .header-inner:after,
+        .hero:after,
+        .cards:after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        .brand {
+            display: inline-block;
+            vertical-align: middle;
+            width: 48%;
+        }
+
+        .brand img {
+            float: left;
+            width: 65px;
+            height: 65px;
+            margin-right: 12px;
+        }
+
+        .brand h2 {
+            margin: 7px 0 3px;
+            color: #07336d;
+            font-size: 19px;
+        }
+
+        .brand p {
+            margin: 0;
+            color: #75849a;
+            font-size: 12px;
+        }
+
+        nav {
+            float: right;
+            padding-top: 23px;
+        }
+
+        nav a {
+            display: inline-block;
+            margin-left: 18px;
+            color: #17365f;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #bd2454;
+        }
+
+        .hero {
+            max-width: 1500px;
+            margin: 0 auto;
+            background: #07336d;
+            color: white;
+            overflow: hidden;
+        }
+
+   .hero-copy {
+    float: left;
+    width: 44%;
+    min-height: 350px;
+    padding: 55px 3% 40px 5%;
+    background: #041d42;
+    position: relative;
+    z-index: 2;
+}
+.hero-copy:after {
+    content: "";
+    position: absolute;
+    top: -15px;
+    right: -55px;
+    width: 100px;
+    height: 115%;
+    background: linear-gradient(
+        135deg,
+        #041d42 0%,
+        #07336d 42%,
+        #0b4b91 43%,
+        #07336d 65%,
+        #041d42 66%
+    );
+    transform: skewX(-19deg);
+    z-index: -3;
+}
+
+.hero-copy {
+    float: left;
+    width: 44%;
+    min-height: 350px;
+    padding: 55px 3% 40px 5%;
+    background: #04152f;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-copy:after {
+    content: "";
+    position: absolute;
+    top: -15px;
+    right: -55px;
+    width: 100px;
+    height: 115%;
+    background: linear-gradient(
+        135deg,
+        #04152f 0%,
+        #062653 35%,
+        #0b3d78 36%,
+        #062653 60%,
+        #04152f 61%
+    );
+    transform: skewX(-19deg);
+    z-index: 3;
+}
+
+.hero-copy:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: -95px;
+    width: 25px;
+    height: 100%;
+    background: #1761a5;
+    transform: skewX(-19deg);
+    opacity: 0.8;
+    z-index: 4;
+}
+
+.hero-copy > * {
+    position: relative;
+    z-index: 5;
+}
+        .hero-label {
+            display: inline-block;
+            margin-bottom: 17px;
+            padding: 5px 12px;
+            border: 1px solid #7295c4;
+            color: #dceaff;
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        .hero h1 {
+            margin: 0 0 18px;
+            font-size: 34px;
+            line-height: 1.3;
+        }
+
+        .hero p {
+            margin: 0 0 25px;
+            color: #e1eafa;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .main-button {
+            display: inline-block;
+            padding: 12px 22px;
+            background: #bd1748;
+            color: white;
+            border-radius: 25px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .main-button:hover {
+            background: #94123a;
+        }
+
+       .hero-photo {
+    float: right;
+    width: 56%;
+    height: 350px;
+    overflow: hidden;
+    background: #d9e4f2;
+    position: relative;
+    z-index: 1;
+}
+
+        .hero-photo img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .cards-section {
+            max-width: 1400px;
+            margin: -15px auto 0;
+            padding: 0 3% 35px;
+            position: relative;
+        }
+
+        .cards {
+            text-align: center;
+        }
+
+        .card {
+            display: inline-block;
+            vertical-align: top;
+            width: 22.5%;
+            min-height: 165px;
+            margin: 0 1% 15px;
+            padding: 22px 16px;
+            background: white;
+            border: 1px solid #e0e7f0;
+            border-radius: 10px;
+            box-shadow: 0 5px 16px rgba(15, 49, 91, 0.10);
+            text-align: left;
+            color: #17365f;
+        }
+
+        .card:hover {
+            border-color: #bd2454;
+        }
+
+        .card-number {
+            display: block;
+            margin-bottom: 12px;
+            color: #bd2454;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .card h3 {
+            margin: 0 0 9px;
+            font-size: 17px;
+        }
+
+        .card p {
+            margin: 0;
+            color: #6c7b90;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .card-more {
+            display: inline-block;
+            margin-top: 14px;
+            color: #064da0;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .info-strip {
+            padding: 25px 4%;
+            background: #dce9fb;
+            border-top: 1px solid #cbdcf3;
+            border-bottom: 1px solid #cbdcf3;
+            text-align: center;
+        }
+
+        .info-strip strong {
+            display: inline-block;
+            margin: 5px 25px;
+            color: #123d75;
+            font-size: 14px;
+        }
+
+        footer {
+            padding: 24px 4%;
+            background: #062957;
+            color: #dbe7f8;
+            text-align: center;
+            font-size: 12px;
+        }
+
+        footer strong {
+            color: white;
+            font-size: 15px;
+        }
+
+        footer p {
+            margin: 6px 0;
+        }
+
+        @media screen and (max-width: 1000px) {
+            .brand {
+                width: 100%;
+            }
+
+            nav {
+                float: none;
+                padding: 12px 0 5px;
+            }
+
+            nav a {
+    font-size: 12px;
+    margin-right: 11px;
+}
+
+.hero {
+    height: auto;
+}
+
+.hero-copy {
+    width: 100%;
+    min-height: auto;
+    padding: 35px 6%;
+    clip-path: none;
+}
+
+.hero-photo {
+    position: relative;
+    width: 100%;
+    height: 230px;
+}
+
+.hero h1 {
+    font-size: 27px;
+}
+
+.cards-section {
+    margin-top: 15px;
+    padding: 0 4% 25px;
+}
+
+.card {
+    width: 100%;
+    margin: 0 0 13px;
+    min-height: auto;
+}
+
+.info-strip strong {
+    display: block;
+    margin: 12px 0;
+}
+            }
+
+            .hero-copy {
+                width: 45%;
+                padding: 40px 3%;
+            }
+
+            .hero-photo {
+                width: 55%;
+            }
+
+            .card {
+                width: 46%;
+            }
+        }
+
+        @media screen and (max-width: 650px) {
+            .brand img {
+                width: 52px;
+                height: 52px;
+            }
+
+            .brand h2 {
+                font-size: 15px;
+            }
+
+            nav a {
+                font-size: 12px;
+                margin-right: 11px;
+            }
+
+          .hero {
+    height: auto;
+}
+
+.hero-copy {
+    width: 100%;
+    min-height: auto;
+    padding: 35px 6%;
+    clip-path: none;
+}
+
+.hero-photo {
+    position: relative;
+    width: 100%;
+    height: 230px;
+}
+
+.hero h1 {
+    font-size: 27px;
+}
+
+            .hero h1 {
+                font-size: 27px;
+            }
+
+            .hero-photo {
+                height: 230px;
+            }
+
+            .cards-section {
+                margin-top: 15px;
+                padding: 0 4% 25px;
+            }
+
+            .card {
+                width: 100%;
+                margin: 0 0 13px;
+                min-height: auto;
+            }
+
+            .info-strip strong {
+                display: block;
+                margin: 12px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="top-line"></div>
+
+<header>
+    <div class="header-inner">
+
+        <div class="brand">
+            <img src="/static/talco.jpg" alt="TALCO">
+
+            <div>
+                <h2>ЧСК «Ширкати Алюминийи Тоҷик»</h2>
+                <p>Сомонаи расмии корхона</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="/">Асосӣ</a>
+            <a href="#company">Дар бораи корхона</a>
+            <a href="#reports">Ҳисоботҳо</a>
+            <a href="#contacts">Тамос</a>
+        </nav>
+
+    </div>
+</header>
+
+<section class="hero">
+
+    <div class="hero-copy">
+
+        <div class="hero-label">TALCO — СИСТЕМАИ ИТТИЛООТӢ</div>
+
+        <h1>ЧСК «Ширкати Алюминийи Тоҷик»</h1>
+
+        <p>
+            Системаи ягонаи иттилоотӣ ва ҳисоботии корхона.
+            Маълумотҳои истеҳсолӣ, нишондиҳандаҳо ва ҳисоботҳо
+            дар як муҳити муосири электронӣ.
+        </p>
+
+        <a class="main-button" href="#company">
+            Ба система гузаштан &rarr;
+        </a>
+
+    </div>
+
+    <div class="hero-photo">
+        <img src="/static/factory.jpg" alt="Корхонаи алюминийи тоҷик">
+    </div>
+
+</section>
+
+<main>
+
+    <section class="cards-section" id="company">
+
+        <div class="cards">
+
+            <a href="/data" class="card">
+                <span class="card-number">01 / SPEKAN</span>
+                <h3>Маълумоти SPEKAN</h3>
+                <p>Маълумоти асосӣ ва нишондиҳандаҳои истеҳсолӣ.</p>
+                <span class="card-more">Кушодани бахш &rarr;</span>
+            </a>
+
+            <a href="/import" class="card">
+                <span class="card-number">02 / IMPORT</span>
+                <h3>Воридоти маълумот</h3>
+                <p>Ворид кардани маълумоти нав аз файли TXT.</p>
+                <span class="card-more">Кушодани бахш &rarr;</span>
+            </a>
+
+            <a href="#reports" class="card">
+                <span class="card-number">03 / REPORTS</span>
+                <h3>Ҳисоботҳо</h3>
+                <p>Ҳисоботҳои истеҳсолӣ ва таҳлили маълумотҳо.</p>
+                <span class="card-more">Дидани маълумот &rarr;</span>
+            </a>
+
+            <a href="#company" class="card">
+                <span class="card-number">04 / COMPANY</span>
+                <h3>Дар бораи корхона</h3>
+                <p>Маълумоти умумӣ ва фаъолияти корхона.</p>
+                <span class="card-more">Маълумоти бештар &rarr;</span>
+            </a>
+
+        </div>
+
+    </section>
+
+    <section class="info-strip" id="reports">
+        <strong>Саноати пешрафтаи Тоҷикистон</strong>
+        <strong>Сифат ва рушди истеҳсолот</strong>
+        <strong>Ҳамкории боэътимод</strong>
+    </section>
+
+</main>
+
+<footer id="contacts">
+    <strong>ЧСК «Ширкати Алюминийи Тоҷик»</strong>
+    <p>Сомонаи расмии корхона</p>
+    <p>© 2026 TALCO. Ҳамаи ҳуқуқҳо ҳифз шудаанд.</p>
+</footer>
+
+</body>
+</html>
